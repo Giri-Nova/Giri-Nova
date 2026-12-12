@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88" role="img" aria-label="End of profile - Giri M">
+  <defs><linearGradient id="light"><stop stop-color="#e7e7e7" stop-opacity="0"/><stop offset=".5" stop-color="#000000"/><stop offset="1" stop-color="#e7e7e7" stop-opacity="0"/></linearGradient></defs>
+  <style>.signal{animation:slide 6s ease-in-out infinite}@keyframes slide{0%{transform:translateX(-180px);opacity:0}15%,85%{opacity:1}100%{transform:translateX(1000px);opacity:0}}@media(prefers-reduced-motion:reduce){.signal{animation:none;display:none}}</style>
+  <rect x="1" y="1" width="998" height="86" rx="15" fill="#ffffff" stroke="#d0d0d0"/>
+  <path d="M30 24H970" stroke="#d0d0d0"/>
+  <svg x="30" y="22" width="940" height="4" viewBox="0 0 940 4" overflow="hidden"><rect class="signal" width="180" height="4" fill="url(#light)"/></svg>
+  <text x="30" y="57" fill="#555555" font-size="13" letter-spacing="2" font-family="monospace">GIRI M / DEVELOPER PROFILE</text>
+  <text x="970" y="57" text-anchor="end" fill="#000000" font-size="13" letter-spacing="2" font-family="monospace">EOF_</text>
+</svg>
