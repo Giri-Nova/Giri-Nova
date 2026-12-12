@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Giri M — AI Developer and Full-Stack Engineer</title>
+  <desc id="desc">White-first monochrome engineering banner with a softly animated orbital network.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e7e7e7" stroke-width="0.7"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#ffffff"/><stop offset="0.58" stop-color="#ffffff" stop-opacity="0.7"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#b0b0b0" stop-opacity="0"/><stop offset="0.5" stop-color="#000000"/><stop offset="1" stop-color="#b0b0b0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+    .sans{font-family:Arial,Helvetica,sans-serif}
+    .orbit{transform-origin:795px 166px;animation:spin 24s linear infinite}
+    .orbit2{transform-origin:795px 166px;animation:spin 34s linear infinite reverse}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    .beam{animation:sweep 7s ease-in-out infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+    @keyframes sweep{0%{transform:translateX(-300px);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateX(1100px);opacity:0}}
+    @media(prefers-reduced-motion:reduce){.orbit,.orbit2,.pulse,.beam{animation:none}.beam{display:none}}
+  </style>
+  <rect x="1" y="1" width="998" height="338" rx="22" fill="#ffffff" stroke="#d0d0d0" stroke-width="2"/>
+  <rect x="20" y="20" width="960" height="300" rx="12" fill="url(#grid)"/>
+  <rect x="20" y="20" width="960" height="300" rx="12" fill="url(#fade)"/>
+  <path d="M40 60V40H60M940 40H960V60M40 280V300H60M940 300H960V280" fill="none" stroke="#777777" stroke-width="1.4"/>
+  <circle cx="59" cy="69" r="4" fill="#000000" class="pulse"/>
+  <text x="73" y="74" fill="#555555" font-size="13" letter-spacing="2" class="mono">DEVELOPER PROFILE / 01</text>
+  <text x="55" y="163" fill="#000000" font-size="86" font-weight="700" letter-spacing="-4" class="sans">GIRI M.</text>
+  <text x="59" y="205" fill="#222222" font-size="24" class="sans">AI Developer | Full-Stack Engineer</text>
+  <text x="59" y="247" fill="#555555" font-size="13" letter-spacing="1.5" class="mono">INTELLIGENT SYSTEMS. RELIABLE SOFTWARE.</text>
+  <g fill="none" stroke="#b8b8b8">
+    <circle cx="795" cy="166" r="119" stroke-dasharray="2 7"/>
+    <circle cx="795" cy="166" r="91"/>
+    <circle cx="795" cy="166" r="61" stroke-dasharray="5 6"/>
+    <path d="M676 166H914M795 47V285" stroke="#d6d6d6"/>
+    <path d="M795 75L882 138L849 239H741L708 138Z" stroke="#777777"/>
+    <path d="M795 75L849 239L708 138H882L741 239Z" stroke="#999999"/>
+  </g>
+  <g class="orbit" fill="#000000"><circle cx="795" cy="47" r="5"/><circle cx="795" cy="285" r="3" fill="#777777"/></g>
+  <g class="orbit2" fill="#555555"><circle cx="886" cy="166" r="4"/><circle cx="704" cy="166" r="4"/></g>
+  <g fill="#333333"><circle cx="795" cy="75" r="3"/><circle cx="882" cy="138" r="3"/><circle cx="849" cy="239" r="3"/><circle cx="741" cy="239" r="3"/><circle cx="708" cy="138" r="3"/></g>
+  <circle cx="795" cy="166" r="29" fill="#ffffff" stroke="#555555" class="pulse"/>
+  <text x="795" y="172" text-anchor="middle" fill="#000000" font-size="17" font-weight="bold" class="mono">GM</text>
+  <path d="M59 278H941" stroke="#d0d0d0"/>
+  <svg x="59" y="276" width="882" height="4" viewBox="0 0 882 4" overflow="hidden"><rect width="230" height="4" fill="url(#beam)" class="beam"/></svg>
+</svg>
