@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Giri M — AI Developer and Full-Stack Engineer" />
+<a href="https://girimanigandan.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Giri M portfolio" /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+intelligent+systems.;Engineering+reliable+software.;Learning.+Experimenting.+Building." />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=111111&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+intelligent+systems.;Engineering+reliable+software.;Learning.+Experimenting.+Building." alt="Building intelligent systems. Engineering reliable software. Learning, experimenting, building." />
 </picture>
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://girimanigandan.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/girimanigandan03)
 [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Giri-Nova?tab=repositories)
 [![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:girimanigandanofficial@gmail.com)
@@ -33,16 +34,14 @@ CURRENT FOCUS
 
 ## 02 / Selected Projects
 
-| Project | Overview | Focus |
-| :--- | :--- | :--- |
-| **Multi-Agent AI Platform** | Platform for orchestrating collaborative AI agents. | Agent orchestration · AI systems |
-| **Smart City Digital Twin** | Real-time simulation and visualization of urban systems. | Simulation · Data visualization |
-| **Plant Disease Detection** | Computer vision model for identifying crop diseases. | Machine learning · Computer vision |
-| **AI Portfolio & Full-Stack Apps** | End-to-end web applications powered by AI. | Web engineering · AI integration |
+| Project | Overview |
+| :--- | :--- |
+| [**MindMesh**](https://girimanigandan.vercel.app/projects/mindmesh.html) | Private AI assistant that answers questions about your documents and cites its sources. |
+| [**DemandCast AI**](https://girimanigandan.vercel.app/projects/demandcast-ai.html) | Retail demand forecasting from historical sales with XGBoost. |
+| [**TomaDetect**](https://girimanigandan.vercel.app/projects/tomadetect.html) | EfficientNet-B0 model that identifies tomato plant diseases from leaf images. |
+| [**Zevaris AI**](https://girimanigandan.vercel.app/projects/zevaris.html) | Multi-agent platform for research, coding, analysis, and automation. |
 
-<!-- Add verified project repository and demo links here when available. -->
-
-[Explore my repositories →](https://github.com/Giri-Nova?tab=repositories)
+[View all projects](https://girimanigandan.vercel.app/projects.html) · [Browse GitHub repositories](https://github.com/Giri-Nova?tab=repositories)
 
 ## 03 / Technical Stack
 
@@ -123,7 +122,7 @@ CURRENT FOCUS
 
 **Build with purpose. Learn continuously.**
 
-Interested in AI, software engineering or open-source collaboration? [Let's connect.](https://www.linkedin.com/in/girimanigandan03)
+Interested in AI, software engineering or open-source collaboration? [Get in touch](https://girimanigandan.vercel.app/contact.html) or [connect on LinkedIn](https://www.linkedin.com/in/girimanigandan03).
 
 ![Profile views](https://komarev.com/ghpvc/?username=Giri-Nova&style=flat-square&color=000000&label=PROFILE+VIEWS)
 
